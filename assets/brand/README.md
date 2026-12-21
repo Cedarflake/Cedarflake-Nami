@@ -10,7 +10,9 @@ This directory is the source of truth for checked-in Nami brand images.
 
 ## Display permissions
 
-The [Cedarflake brand guidelines v1.0](https://github.com/Cedarflake/Cedarflake/blob/ff0aa7b7bb849ece234bc01c0053e305efec5229/BRANDING.md) cover these three designs and the site icons generated from them. The rights holders retain ownership of the artwork. Existing rights under applicable law or other licenses are preserved.
+The [Cedarflake brand and media guidelines v1.1](https://github.com/Cedarflake/Cedarflake/blob/2570cf86bc26c2162460a3a6864219aea6edb276/BRANDING.md) cover these three designs and their generated site icons. The rights holders retain ownership. Existing rights under applicable law or other licenses are preserved.
+
+You can share your own Nami screenshots and recordings for reviews, tutorials and other covered uses. Check for private destinations, access tokens and personal data before posting. This permission covers only the interface elements Cedarflake can license. No official Nami screenshots or demos are listed for reuse.
 
 ### Self-hosted instances and QR codes
 

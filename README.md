@@ -78,7 +78,7 @@ For existing Cloudflare build integrations that run from the repository root, `p
 
 Apache-2.0. See [LICENSE](LICENSE).
 
-The [Cedarflake brand guidelines v1.0](https://github.com/Cedarflake/Cedarflake/blob/ff0aa7b7bb849ece234bc01c0053e305efec5229/BRANDING.md) cover display of Nami's wordmark and icons. You may keep the built-in branding on a self-hosted instance and save, print or share QR codes with the default center image. See [Nami brand assets](assets/brand/README.md#self-hosted-instances-and-qr-codes).
+See the [Cedarflake brand and media guidelines v1.1](https://github.com/Cedarflake/Cedarflake/blob/2570cf86bc26c2162460a3a6864219aea6edb276/BRANDING.md) for use of Nami's marks and your own screenshots or recordings. Self-hosted instances may keep the built-in branding. You may save, print and share QR codes with the default center image. Do not imply that Cedarflake operates your instance or endorses its links. See [Nami brand assets](assets/brand/README.md#self-hosted-instances-and-qr-codes).
 
 ---
 

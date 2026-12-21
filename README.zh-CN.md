@@ -78,7 +78,7 @@ pnpm assets:check
 
 Apache-2.0，详见 [LICENSE](LICENSE)。
 
-展示 Nami 字标和图标时，适用 [Cedarflake 品牌使用规则 1.0](https://github.com/Cedarflake/Cedarflake/blob/ff0aa7b7bb849ece234bc01c0053e305efec5229/BRANDING.md)。自建实例可以保留内置标识，也可以保存、印刷和分享带默认中心图的二维码。请勿让人误以为 Cedarflake 运营该实例或为链接提供担保。详见 [Nami 品牌素材说明](assets/brand/README.md#self-hosted-instances-and-qr-codes)。
+展示 Nami 标识或分享自己截取的界面、录制的演示时，请参阅 [Cedarflake 品牌与展示素材使用规则 1.1](https://github.com/Cedarflake/Cedarflake/blob/2570cf86bc26c2162460a3a6864219aea6edb276/BRANDING.md)。自建实例可以保留内置标识，也可以保存、印刷和分享带默认中心图的二维码。请勿让人误以为 Cedarflake 运营该实例或为链接提供担保。详见 [Nami 品牌素材说明](assets/brand/README.md#self-hosted-instances-and-qr-codes)。
 
 ---
 
